@@ -11,6 +11,11 @@
     {
        "matchPackageNames": ["/^@replikanti//"],
        "automerge": true
+    },
+    {
+      "description": ["Open the weekly lock file refresh before every other update. It sorts last by default, and the limit of two new pull requests an hour then never lets it through."],
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "prPriority": 10
     }
   ]
 }
