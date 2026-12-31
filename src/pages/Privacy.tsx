@@ -144,7 +144,7 @@ const Privacy = () => {
                 <p>
                   For specific requests, please contact us via our{" "}
                   <a href="/support" className="text-primary hover:underline">Support Center</a> or{" "}
-                  email us directly at <strong>ylohnitram@gmail.com</strong>.
+                  email us directly at <strong>martin@replikanti.dev</strong>.
                 </p>
               </CardContent>
             </Card>

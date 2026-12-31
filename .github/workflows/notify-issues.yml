@@ -32,7 +32,7 @@ jobs:
           username: ${{ secrets.ALERT_EMAIL_USER }}
           password: ${{ secrets.ALERT_EMAIL_PASSWORD }}
           subject: "[FlowLint Web] New Issue: ${{ github.event.issue.title }}"
-          to: mholy1983@gmail.com
+          to: martin@replikanti.dev
           from: GitHub Notifications
           body: |
             A new issue has been opened in ${{ github.repository }}
@@ -56,7 +56,7 @@ jobs:
           username: ${{ secrets.ALERT_EMAIL_USER }}
           password: ${{ secrets.ALERT_EMAIL_PASSWORD }}
           subject: "[FlowLint Web] Issue Closed: ${{ github.event.issue.title }}"
-          to: mholy1983@gmail.com
+          to: martin@replikanti.dev
           from: GitHub Notifications
           body: |
             An issue has been closed in ${{ github.repository }}
